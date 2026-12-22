@@ -1,9 +1,8 @@
 # SQL Injection Detector
 
-A defensive SOC portfolio project. It flags SQL injection patterns in individual request values
-and in Apache/Nginx access logs, groups findings by source IP, stores runs in SQLite, and shows them
-in a Streamlit dashboard. It is rule-based and deterministic. **Inputs are analysed as text only:
-nothing is executed, sent to a database, or forwarded.** Sample data is synthetic.
+[![SQL Injection Detector CI](https://github.com/shivling-jangam/sql-injection-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/shivling-jangam/sql-injection-detector/actions/workflows/ci.yml)
+
+A defensive SOC portfolio project. It flags SQL injection patterns in individual request values and in Apache/Nginx access logs, groups findings by source IP, stores runs in SQLite, and shows them in a Streamlit dashboard. It is rule-based and deterministic. **Inputs are analysed as text only: nothing is executed, sent to a database, or forwarded.** Sample data is synthetic.
 
 ## Architecture
 ```text
