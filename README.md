@@ -80,3 +80,8 @@ POST-body and header scanning, a labelled payload corpus to measure precision an
 
 ## Deploy the dashboard (optional)
 Push to GitHub and create a Streamlit Community Cloud app with main file `dashboard/app.py`.
+
+
+## 🚀 Live Dashboard
+
+[Open SQL Injection Detector Dashboard](https://sql-injection-detector-9rnu6cknpv3veuw7cnelr7.streamlit.app)
