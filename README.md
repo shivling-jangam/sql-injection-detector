@@ -85,3 +85,11 @@ Push to GitHub and create a Streamlit Community Cloud app with main file `dashbo
 ## 🚀 Live Dashboard
 
 [Open SQL Injection Detector Dashboard](https://sql-injection-detector-9rnu6cknpv3veuw7cnelr7.streamlit.app)
+
+## 📸 Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### SQL Injection Analysis
+![SQL Injection Analysis](screenshots/sql-injection-analysis.png)
