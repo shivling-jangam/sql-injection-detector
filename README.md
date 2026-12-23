@@ -91,4 +91,13 @@ Push to GitHub and create a Streamlit Community Cloud app with main file `dashbo
 ![Dashboard Overview](screenshots/dashboard-overview.png)
 
 ### SQL Injection Analysis
-![SQL Injection Analysis](screenshots/sql-injection-analysis.png)
+![SQL Injection Analysis](screenshots/sql-injection-analysis.png) 
+
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
